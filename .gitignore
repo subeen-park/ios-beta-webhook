@@ -1,0 +1,5 @@
+.env
+*.bat
+beta_cache.json
+sent_versions.json
+run_log.txt
